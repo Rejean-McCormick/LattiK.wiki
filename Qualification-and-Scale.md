@@ -1,5 +1,11 @@
 # Qualification and ×1,000,000 strategy
 
+## Snapshot verification — 2026-12-08
+
+`PYTHONPATH=src python -m pytest -q` passed **5 tests** in an isolated Linux copy. This covers the supplied UNESCO map and Hadoop P2 local tasks, not execution under an actual HDFS/YARN cluster, restart recovery or millionfold scaling. Preserve the separate distributed qualification gates.
+
+> **Current checkpoint:** [[UNESCO-P1]] records the local reference map and measured counts; [[Hadoop-P2]] records exact local equivalence of Streaming tasks. Actual HDFS/YARN/MapReduce execution, restart, production integration and millionfold scale are still unqualified.
+
 ## Scale
 
 Size nodes N, observed edges E, degree distribution/max, average record size, versions and facets independently. A potential pair among N entities is not a real edge; do not compute an N² Cartesian product. Synthetic scenarios should model hubs, long chains, isolated components, variants, unavailable references, layers, changes and size imbalance. They are not real knowledge.

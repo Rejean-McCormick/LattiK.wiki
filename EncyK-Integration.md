@@ -40,3 +40,26 @@ Compare current and experimental policies on identical candidate sets and budget
 
 ---
 [Home](Home) · [Roadmap](Roadmap)
+
+## Référence propriétaire — snapshot du 7 décembre 2026
+
+Integration design, not operational certification.
+
+### Verified reference dataset
+
+Audit run on `EncyKlopedia_Code_snapshot(20261124-172530).zip`, restricted to `ecosystem/UNESCO_Kristals/branches/unesco-mt*/canon/domain/unesco-source.json`:
+
+| Measure | Value |
+|---|---:|
+| Branch files | 88 |
+| Distinct concepts | 4,500 |
+| Distinct directed typed triples (`broader`, `related`) | 16,926 |
+| Triples sharing a branch | 8,521 |
+| Cross-branch triples without a shared branch | 8,405 |
+| Distinct undirected cross-branch pairs | 4,417 |
+| Targets outside inventory | 0 |
+| Concepts with multiple memberships in this specific corpus | 0 |
+
+Reciprocal relationships count separately as triples. This describes the snapshot, not all UNESCO knowledge or current local state. audit_unesco.py (`../tools/audit_unesco.py`) reproduces the measure without extracting the ZIP or modifying the source. `narrower` relations are excluded to avoid counting an additional inverse representation; future treatment must be explicit.
+
+Source du dépôt : `docs/05-encyk-integration.md` (extrait documentaire ; les résultats de test mentionnés sont ceux de la source, non réexécutés pour cette mise à jour).

@@ -24,3 +24,7 @@ Relation: stable ID within a snapshot, source, target, direction, type, layer, e
 
 ---
 [Home](Home) · [Roadmap](Roadmap)
+
+## Executable P1 reference
+
+The UNESCO P1 implementation, measured counts, reproducibility and current limits are maintained in [UNESCO P1](UNESCO-P1). These derived maps do not confer canonical authority or proof usability. The proposed query/response formats above remain drafts; the P1 builder does not establish a general runtime query API.
