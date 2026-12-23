@@ -1,5 +1,9 @@
 # Roadmap (proposed)
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** PRF-23 is an unreleased local design profile; the ARK-20 hypothesis must not be treated as a normative standard. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 | Stage | Deliverable | Gate |
 |---|---|---|
 | P0 | Documentation, source audit and decisions | Owner validation; no migration |

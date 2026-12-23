@@ -1,5 +1,11 @@
 # LattiK — Crystalline Knowledge Network
 
+<!-- koa-wiki-source-review-20261223:begin -->
+> **Source review — 23 December 2026.** The captured source is consistent with the existing architectural and limited local-audit scope.
+>
+> **Version/scope: ** Foundational documentation 0.1.0; proposed recursive navigation. See [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23) for sources, limitations and dated evidence.
+<!-- koa-wiki-source-review-20261223:end -->
+
 > Knowledge complexity must not become access complexity.
 
 LattiK is the proposed recursive navigation layer of the kOA Digital Ecosystem. Inspired by crystal lattices, it organizes landmarks, corridors, territories, facets and maps of maps so people and machines can navigate knowledge without mobilizing its entire content. It does not impose a periodic grid or a unique hierarchy.

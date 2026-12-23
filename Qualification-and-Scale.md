@@ -1,5 +1,9 @@
 # Qualification and ×1,000,000 strategy
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** LattiK derives sparse landmarks, corridors, territories and maps of maps from observed source relationships. First use is EncyKlopedia discovery, not a second canonical graph or source authority. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 ## Snapshot verification — 2026-12-08
 
 `PYTHONPATH=src python -m pytest -q` passed **5 tests** in an isolated Linux copy. This covers the supplied UNESCO map and Hadoop P2 local tasks, not execution under an actual HDFS/YARN cluster, restart recovery or millionfold scaling. Preserve the separate distributed qualification gates.
